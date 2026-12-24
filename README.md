@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:071426,50:0078D4,100:00CFFF&height=230&section=header&text=Neeraj%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Azure%20Cloud%20Architect%20%7C%20DevSecOps" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=00CFFF&background=020617&center=true&vCenter=true&width=900&lines=Neeraj+Kumar;Senior+DevSecOps+Architect;Azure+Cloud+Consultant" alt="Typing SVG" />
 
 # Senior DevSecOps Architect & Azure Cloud Consultant
 
