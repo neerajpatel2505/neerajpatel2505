@@ -97,39 +97,20 @@ Combines a software development foundation in **Python, Django and Django REST F
 
 ## 🧭 Core Competencies
 
-
-
 | Area | Skills & Technologies |
-
 |---|---|
-
-| DevOps & DevSecOps | CI/CD automation, Shift-Left Security, Secure SDLC, release management, deployment automation, production support |
-
-| Cloud & Infrastructure | Microsoft Azure, Azure architecture, AWS, GCP, high availability, disaster recovery |
-
-| Infrastructure as Code | Terraform, Ansible, Azure Bicep, AWS CloudFormation, Pulumi |
-
-| CI/CD & Source Control | Azure DevOps, YAML pipelines, GitHub Actions, Git, GitHub, GitLab, Bitbucket, Azure Repos |
-
-| Containers & Orchestration | Docker, Kubernetes, containerized application deployment, container security |
-
-| Cloud Security & Identity | Microsoft Entra ID, Azure RBAC, IAM, Azure Key Vault, Microsoft Defender for Cloud |
-
-| Application Security | SAST, DAST, SCA, SonarQube, Snyk, Trivy, Checkov, OWASP ZAP, HashiCorp Vault |
-
-| Monitoring & Observability | Azure Monitor, Log Analytics, Prometheus, Grafana, troubleshooting, root cause analysis |
-
-| Programming & Automation | Python, Bash, PowerShell, Django, Django REST Framework, REST APIs |
-
-| Operating Systems | Linux administration, Windows Server |
-
-| FinOps | Azure Cost Management, Infracost, Kubecost, OpenCost |
-
-| Leadership & Delivery | Team management, stakeholder management, technical leadership, project coordination, Agile delivery |
-
-
-
-## ☁️ Azure Cloud & Infrastructure
+| **DevOps & DevSecOps** | CI/CD automation, Shift-Left Security, Secure SDLC, release management, deployment automation, production support |
+| **Cloud & Infrastructure** | Microsoft Azure, Azure architecture, AWS, GCP, high availability, disaster recovery |
+| **Infrastructure as Code** | Terraform, Ansible, Azure Bicep, AWS CloudFormation, Pulumi |
+| **CI/CD & Source Control** | Azure DevOps, YAML pipelines, GitHub Actions, Git, GitHub, GitLab, Bitbucket, Azure Repos |
+| **Containers & Orchestration** | Docker, Kubernetes, containerized application deployment, container security |
+| **Cloud Security & Identity** | Microsoft Entra ID, Azure RBAC, IAM, Azure Key Vault, Microsoft Defender for Cloud |
+| **Application Security** | SAST, DAST, SCA, SonarQube, Snyk, Trivy, Checkov, OWASP ZAP, HashiCorp Vault |
+| **Monitoring & Observability** | Azure Monitor, Log Analytics, Prometheus, Grafana, troubleshooting, root cause analysis |
+| **Programming & Automation** | Python, Bash, PowerShell, Django, Django REST Framework, REST APIs |
+| **Operating Systems** | Linux administration, Windows Server |
+| **FinOps** | Azure Cost Management, Infracost, Kubecost, OpenCost |
+| **Leadership & Delivery** | Team management, stakeholder management, technical leadership, project coordination, Agile delivery |## ☁️ Azure Cloud & Infrastructure
 
 
 
