@@ -1,17 +1,18 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:1D4ED8,75:06B6D4,100:7C3AED&height=220&section=header&text=Neeraj%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Animated profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:1D4ED8,75:06B6D4,100:7C3AED&height=220&section=header&text=Neeraj%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Neeraj Kumar profile header"/>
 
-# ☁️ Azure Cloud & Terraform Engineer
+# Senior DevSecOps Architect & Azure Cloud Consultant
 
-### Python Backend Developer | Django REST Framework | Infrastructure as Code
+### Cloud Infrastructure | DevSecOps | Terraform | CI/CD | Python & Django
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=700&color=06B6D4&center=true&vCenter=true&width=800&lines=Azure+Cloud+%7C+Terraform+%7C+IaC;Automating+Cloud+Infrastructure;Azure+DevOps+%7C+CI%2FCD+Pipelines;Python+%7C+Django+%7C+REST+APIs;Building+Scalable+Cloud-Ready+Applications" alt="Animated professional introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=700&color=06B6D4&center=true&vCenter=true&width=900&lines=Azure+Cloud+Architecture+%7C+Infrastructure+as+Code;DevSecOps+%7C+Shift-Left+Security+%7C+Secure+SDLC;Terraform+%7C+Azure+DevOps+%7C+CI%2FCD+Automation;Docker+%7C+Kubernetes+%7C+Cloud+Security;Python+%7C+Django+%7C+REST+API+Development" alt="Professional technology focus"/>
 
 <p>
-  <img src="https://img.shields.io/badge/FOCUS-Azure_Cloud-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Cloud"/>
+  <img src="https://img.shields.io/badge/ROLE-Senior_DevSecOps_Architect-0F766E?style=for-the-badge" alt="Senior DevSecOps Architect"/>
+  <img src="https://img.shields.io/badge/CLOUD-Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
   <img src="https://img.shields.io/badge/IaC-Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-  <img src="https://img.shields.io/badge/BACKEND-Python_&_Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Python and Django"/>
+  <img src="https://img.shields.io/badge/SECURITY-DevSecOps-B91C1C?style=for-the-badge" alt="DevSecOps"/>
 </p>
 
 <p>
@@ -27,75 +28,101 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Professional Profile
 
-I am a software professional focused on **Microsoft Azure, Terraform, Cloud Infrastructure Automation, Python, Django, and Django REST Framework**.
+Senior DevSecOps Architect and Azure Cloud Consultant with **15+ years of stated overall professional experience**, including leadership and management responsibilities, software development, DevOps, cloud infrastructure and DevSecOps. Experienced in designing and supporting Azure infrastructure, automating deployments through Terraform and Azure DevOps YAML pipelines, and integrating security practices into the software delivery lifecycle.
 
-My interests span cloud infrastructure provisioning, Infrastructure as Code (IaC), CI/CD automation, and the development of maintainable backend applications. I enjoy exploring how cloud engineering and backend development work together to deliver reliable, scalable solutions.
+Combines a software development foundation in **Python, Django and Django REST Framework** with hands-on cloud and deployment experience. Focuses on connecting Development, Security and Operations teams to improve delivery automation, infrastructure reliability, security controls and production support.
 
-- ☁️ **Cloud Platform:** Microsoft Azure
-- 🏗️ **Infrastructure as Code:** Terraform
-- 🔄 **DevOps:** Azure DevOps, GitHub Actions, CI/CD
-- 🐍 **Backend Development:** Python, Django, Django REST Framework
-- 🐳 **Containers:** Docker
-- 🔧 **Version Control & Collaboration:** Git, GitHub, Jira
-- 🎓 **Additional Interest:** Technical training and knowledge sharing
+- ☁️ **Cloud & Infrastructure:** Microsoft Azure, cloud architecture and infrastructure operations
+- 🔐 **DevSecOps:** Shift-Left Security, Secure SDLC, vulnerability assessment and security controls
+- 🏗️ **Infrastructure as Code:** Terraform, Ansible, Azure Bicep and infrastructure automation
+- 🔄 **CI/CD:** Azure DevOps, YAML pipelines, GitHub Actions and release automation
+- 🐳 **Containers:** Docker, Kubernetes and container security
+- 🐍 **Software Development:** Python, Django, Django REST Framework and REST APIs
+- 👥 **Leadership:** Team management, stakeholder coordination and cross-functional delivery
 
-## ☁️ Azure Cloud Engineering
+## 🧭 Core Competencies
 
-<p align="center">
+| Area | Skills & Technologies |
+|---|---|
+| DevOps & DevSecOps | CI/CD automation, Shift-Left Security, Secure SDLC, release management, deployment automation, production support |
+| Cloud & Infrastructure | Microsoft Azure, Azure architecture, AWS, GCP, high availability, disaster recovery |
+| Infrastructure as Code | Terraform, Ansible, Azure Bicep, AWS CloudFormation, Pulumi |
+| CI/CD & Source Control | Azure DevOps, YAML pipelines, GitHub Actions, Git, GitHub, GitLab, Bitbucket, Azure Repos |
+| Containers & Orchestration | Docker, Kubernetes, containerized application deployment, container security |
+| Cloud Security & Identity | Microsoft Entra ID, Azure RBAC, IAM, Azure Key Vault, Microsoft Defender for Cloud |
+| Application Security | SAST, DAST, SCA, SonarQube, Snyk, Trivy, Checkov, OWASP ZAP, HashiCorp Vault |
+| Monitoring & Observability | Azure Monitor, Log Analytics, Prometheus, Grafana, troubleshooting, root cause analysis |
+| Programming & Automation | Python, Bash, PowerShell, Django, Django REST Framework, REST APIs |
+| Operating Systems | Linux administration, Windows Server |
+| FinOps | Azure Cost Management, Infracost, Kubecost, OpenCost |
+| Leadership & Delivery | Team management, stakeholder management, technical leadership, project coordination, Agile delivery |
+
+## ☁️ Azure Cloud & Infrastructure
+
+<p>
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
-  <img src="https://img.shields.io/badge/Entra_ID-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Entra ID"/>
+  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Entra ID"/>
 </p>
 
-### Core Azure Areas
+- Azure resource provisioning, configuration and infrastructure management.
+- Azure compute, networking, storage and resource organization.
+- Identity and access management using Microsoft Entra ID, Azure RBAC and IAM.
+- Secure cloud configuration, Key Vault and cloud security controls.
+- Infrastructure reliability, production troubleshooting and root cause analysis.
+- High availability, disaster recovery and cloud resource optimization.
 
-- **Compute & Networking:** Azure Virtual Machines, Virtual Networks, Subnets, Network Security Groups, Load Balancers, NAT Gateway and Azure Bastion.
-- **Storage:** Azure Storage Accounts, Blob Storage and redundancy options.
-- **Identity & Access:** Microsoft Entra ID, Azure RBAC and access management concepts.
-- **Resource Management:** Resource Groups, Subscriptions, Management Groups, tagging and resource organization.
-- **Cloud Architecture:** Azure regions, availability zones, networking and infrastructure design fundamentals.
+## 🏗️ Infrastructure as Code — Terraform
 
-## 🏗️ Terraform & Infrastructure as Code
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
   <img src="https://img.shields.io/badge/Infrastructure_as_Code-IaC-623CE4?style=for-the-badge" alt="Infrastructure as Code"/>
-  <img src="https://img.shields.io/badge/HCL-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white" alt="HashiCorp Configuration Language"/>
+  <img src="https://img.shields.io/badge/HCL-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL"/>
 </p>
 
-### Terraform Skills & Learning Focus
+- Develop reusable Terraform configurations and modules for cloud infrastructure.
+- Provision and manage Azure resources using the AzureRM provider.
+- Manage input variables, locals, outputs, resource dependencies and `for_each`.
+- Structure infrastructure code for repeatable and maintainable deployments.
+- Integrate Terraform workflows into CI/CD pipelines.
+- Apply infrastructure planning, deployment, state management and change control practices.
 
-- Writing Terraform configurations using **HCL**.
-- Configuring the AzureRM provider and managing Azure resources.
-- Provisioning Resource Groups, Virtual Networks, subnets and storage resources.
-- Using Terraform workflow: `init`, `fmt`, `validate`, `plan`, `apply` and `destroy`.
-- Understanding Terraform state, remote backends, state locking and state management.
-- Creating reusable Terraform modules and organizing configurations.
-- Working with input variables, outputs, locals and resource dependencies.
-- Understanding infrastructure drift, imports and environment-specific configurations.
-- Automating infrastructure deployment through Azure DevOps and GitHub Actions.
+## 🔐 DevSecOps & Application Security
 
-> **My Cloud Engineering Goal:** Build repeatable, secure and maintainable Azure infrastructure through Terraform, version control and automated deployment pipelines.
+- Integrate security practices and Shift-Left principles throughout the SDLC.
+- Embed SAST, DAST and SCA checks into CI/CD workflows.
+- Scan container images and infrastructure configurations for security issues.
+- Assess vulnerabilities, review findings and coordinate remediation.
+- Apply identity, access, secrets-management and cloud security controls.
+- Support security compliance validation and secure deployment practices.
+
+<p>
+  <img src="https://img.shields.io/badge/SAST-Shift--Left_Security-8B5CF6?style=for-the-badge" alt="SAST"/>
+  <img src="https://img.shields.io/badge/DAST-Application_Security-DC2626?style=for-the-badge" alt="DAST"/>
+  <img src="https://img.shields.io/badge/SCA-Dependency_Security-0F766E?style=for-the-badge" alt="SCA"/>
+  <img src="https://img.shields.io/badge/Trivy-Container_Scanning-1904DA?style=for-the-badge" alt="Trivy"/>
+  <img src="https://img.shields.io/badge/SonarQube-Code_Quality-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>
+</p>
 
 ## 🔄 Azure DevOps & CI/CD Automation
 
-<p>
-  <img src="https://img.shields.io/badge/Azure_Pipelines-2560E0?style=for-the-badge&logo=azurepipelines&logoColor=white" alt="Azure Pipelines"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
+- Design and maintain Azure DevOps YAML pipelines for build, validation and deployment.
+- Automate infrastructure provisioning and application delivery workflows.
+- Integrate code, dependency, container and infrastructure security checks.
+- Manage Git repositories, branching practices and pipeline configuration.
+- Support release management, deployment troubleshooting and production operations.
+- Improve delivery consistency through automation and cross-team collaboration.
 
-- Building CI/CD pipelines for infrastructure and application workflows.
-- Automating Terraform validation, planning and deployment steps.
-- Managing repositories, pipeline YAML and source control.
-- Exploring self-hosted agents and pipeline execution environments.
-- Containerizing applications with Docker.
-- Learning deployment best practices, configuration management and secure credential handling.
+## 🐳 Containers & Orchestration
 
-## 🐍 Python Backend Development
+- Containerize applications using Docker.
+- Support Kubernetes-based application deployment and orchestration.
+- Apply container image scanning and security practices.
+- Troubleshoot containerized application deployment and runtime issues.
+
+## 🐍 Python, Django & Backend Engineering
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -103,38 +130,124 @@ My interests span cloud infrastructure provisioning, Infrastructure as Code (IaC
   <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
 </p>
 
-- Developing backend applications using Python and Django.
-- Designing REST APIs with Django REST Framework.
-- Working with models, serializers, ViewSets and CRUD operations.
-- Implementing authentication, permissions and API access controls.
-- Integrating relational databases and building database-driven applications.
-- Exploring application deployment and cloud hosting.
+- Develop backend applications using Python, Django and Django REST Framework.
+- Design RESTful APIs for frontend and backend integration.
+- Build database models, optimize queries and manage application data.
+- Implement authentication, authorization and role-based access control.
+- Integrate third-party APIs and troubleshoot application issues.
+- Work across application development and deployment teams.
+
+## 👥 Leadership & Collaboration
+
+- Team management and technical coordination.
+- Stakeholder communication and project coordination.
+- Collaboration across Development, Security and Operations teams.
+- Agile delivery, production issue coordination and root cause analysis.
+- Knowledge sharing, technical guidance and process improvement.
+
+## 💼 Professional Experience
+
+### Senior DevSecOps Architect
+**Kalash Teleservices Pvt. Ltd.** | Nov 2026 – Present | Bhopal, India
+
+- Implement DevSecOps practices and Shift-Left Security principles across the SDLC.
+- Design and maintain secure CI/CD pipelines using Azure DevOps YAML.
+- Integrate SAST, DAST and SCA tools into CI/CD pipelines for automated security checks.
+- Implement Docker image scanning and container security checks using Trivy.
+- Automate Azure infrastructure provisioning and configuration using Terraform.
+- Manage cloud identity and access controls, including Microsoft Entra ID, IAM, Azure RBAC and Key Vault.
+- Coordinate vulnerability assessment, security findings and remediation activities.
+- Support security policies, compliance validation and secure deployment practices.
+- Monitor production environments, troubleshoot deployment issues and perform root cause analysis.
+- Collaborate with Development, Security and Operations teams to improve secure software delivery.
+
+### Senior Software Engineer — DevOps & Cloud Engineering
+**Cybrom Technology Pvt. Ltd. (Official)** | Aug 2023 – Oct 2026 | Bhopal, India
+
+- Managed and supported Azure cloud infrastructure, resource provisioning and configuration.
+- Automated infrastructure provisioning and management using Terraform.
+- Developed and maintained CI/CD pipelines for build, testing and deployment workflows.
+- Developed secure REST APIs with authentication and role-based access control.
+- Supported application containerization and deployment using Docker.
+- Monitored application performance, logs and cloud resources to troubleshoot production issues.
+- Optimized application performance, database queries and infrastructure utilization.
+- Worked with development and operations teams to improve deployment reliability and automation.
+
+### Software Engineer
+**Java R&D Pvt. Ltd.** | Jan 2022 – Aug 2023 | Bhopal, India
+
+- Developed web applications using Python, Django and Django REST Framework.
+- Designed REST APIs for frontend and backend integration.
+- Built database models, optimized queries and managed application data.
+- Developed frontend components using HTML5, CSS3, JavaScript and Bootstrap.
+- Integrated third-party APIs and external services.
+- Implemented authentication, authorization and role-based access control.
+- Resolved application defects and improved backend performance.
+- Participated in code reviews and cross-functional development activities.
+
+### Full Stack Developer Intern
+**Cybrom Technology Pvt. Ltd.** | Jan 2021 – Dec 2021 | Bhopal, India
+
+- Developed web modules using Django, HTML, CSS and Bootstrap.
+- Worked on frontend-backend integration and API consumption.
+- Assisted with debugging and application enhancements.
+
+### DevOps Engineer (Mid-Level)
+**Kalash Teleservices Pvt. Ltd.** | Mar 2019 – Dec 2020 | Bhopal, India
+
+- Implemented Infrastructure as Code using Terraform.
+- Managed Azure cloud and Linux infrastructure, including resource configuration and system administration.
+- Supported Kubernetes-based application deployments and container orchestration.
+- Configured monitoring solutions for infrastructure health and application performance.
+- Automated deployment workflows to improve release efficiency.
+- Performed infrastructure troubleshooting and operational support.
+- Collaborated with development and operations teams to improve deployment stability.
+
+### Junior DevOps Engineer
+**Kalash Teleservices Pvt. Ltd.** | Jan 2017 – Feb 2019
+
+- Developed and maintained CI/CD pipelines for application build, testing and deployment.
+- Managed Linux servers, system configuration and routine administration.
+- Used Git and GitHub for source control and team collaboration.
+- Created Shell scripts to automate routine operational tasks.
+- Supported deployments and troubleshooting across development and production environments.
+
+### DevOps Intern / Trainee
+**Kalash Teleservices Pvt. Ltd.** | Sep 2015 – Dec 2016
+
+- Worked on Linux administration and scripting fundamentals.
+- Assisted senior engineers with application deployment activities.
 
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Cloud | Microsoft Azure |
-| Infrastructure as Code | Terraform, HCL |
-| DevOps & CI/CD | Azure DevOps, Azure Pipelines, GitHub Actions |
-| Containers | Docker |
-| Backend | Python, Django, Django REST Framework |
-| Databases | SQL, PostgreSQL |
-| Frontend | HTML5, CSS3, Bootstrap |
-| Version Control | Git, GitHub |
-| Collaboration | Jira |
+| Cloud | Microsoft Azure, AWS, GCP |
+| DevSecOps | Shift-Left Security, Secure SDLC, SAST, DAST, SCA |
+| IaC | Terraform, Ansible, Azure Bicep, CloudFormation, Pulumi |
+| CI/CD | Azure DevOps, YAML Pipelines, GitHub Actions |
+| Security | Entra ID, Azure RBAC, Key Vault, Defender for Cloud, SonarQube, Snyk, Trivy, Checkov, OWASP ZAP, HashiCorp Vault |
+| Containers | Docker, Kubernetes |
+| Monitoring | Azure Monitor, Log Analytics, Prometheus, Grafana |
+| Programming | Python, Bash, PowerShell |
+| Backend | Django, Django REST Framework, REST APIs |
+| Operating Systems | Linux, Windows Server |
+| FinOps | Azure Cost Management, Infracost, Kubecost, OpenCost |
+| Version Control | Git, GitHub, GitLab, Bitbucket, Azure Repos |
 
-## 🚀 Featured Projects
+## 🚀 Selected Engineering Areas
 
-*Add links to your actual public repositories as you publish these projects.*
+The following are areas of work and project focus. Add links only to repositories that are public and contain the corresponding implementation.
 
-| Project | Technology Stack | Project Goal |
+| Area | Technology | Focus |
 |---|---|---|
-| Azure Infrastructure Automation | Azure, Terraform | Provision Azure resources using reusable IaC configurations |
-| Terraform CI/CD Pipeline | Terraform, Azure DevOps | Automate infrastructure validation and deployment |
-| Azure Network Infrastructure | Azure VNet, Subnets, NSGs | Build structured cloud networking resources |
-| Django REST API | Python, Django, DRF | Develop maintainable REST APIs and CRUD operations |
-| Containerized Backend Application | Django, Docker, Azure | Explore container-based application deployment |
+| Azure Infrastructure Automation | Azure, Terraform | Reusable infrastructure provisioning |
+| Terraform Modules | Terraform, HCL | Modular and maintainable IaC |
+| Secure CI/CD Pipelines | Azure DevOps, YAML | Automated build, validation, security and deployment |
+| DevSecOps Integration | SAST, DAST, SCA, Trivy | Security checks in delivery workflows |
+| Azure Network Infrastructure | VNet, Subnets, NSGs | Cloud network and access configuration |
+| Backend API Development | Python, Django, DRF | REST API design and application integration |
+| Containerized Applications | Docker, Kubernetes | Container build and deployment workflows |
 
 ## 📊 GitHub Statistics
 
@@ -154,22 +267,13 @@ My interests span cloud infrastructure provisioning, Infrastructure as Code (IaC
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neerajpatel2505/neerajpatel2505/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/neerajpatel2505/neerajpatel2505/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity"/>
 
 </div>
 
-## 🎯 Current Engineering Focus
-
-- ☁️ Strengthening Azure cloud infrastructure knowledge.
-- 🏗️ Writing reusable Terraform configurations and modules.
-- 🔄 Automating infrastructure workflows with Azure DevOps and CI/CD.
-- 🔐 Understanding cloud identity, access control and secure deployment practices.
-- 🐍 Building robust Python and Django REST API applications.
-- 📚 Sharing practical programming and cloud engineering knowledge.
-
 ## 🤝 Let's Connect
 
-I welcome opportunities to connect with cloud engineers, DevOps professionals, Python developers, learners and technology enthusiasts.
+I welcome opportunities to connect with cloud and DevSecOps professionals, software engineers, technology leaders and teams working on secure, scalable cloud solutions.
 
 <div align="center">
 
@@ -183,10 +287,9 @@ I welcome opportunities to connect with cloud engineers, DevOps professionals, P
 
 <br/><br/>
 
-### ☁️ Automate Infrastructure. Build Reliable Systems. Keep Learning.
+### ☁️ Secure the Cloud. Automate Delivery. Build Reliable Systems.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:1D4ED8,75:06B6D4,100:0F172A&height=130&section=footer" width="100%" alt="Animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:1D4ED8,75:06B6D4,100:0F172A&height=130&section=footer" width="100%" alt="Profile footer"/>
 
 </div>
-
 
