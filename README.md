@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:1D4ED8,75:06B6D4,100:7C3AED&height=220&section=header&text=Neeraj%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Neeraj Kumar profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0078D4,100:00A4EF&height=220&section=header&text=Neeraj%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Azure%20Cloud%20%7C%20DevSecOps%20%7C%20Terraform%20%7C%20Cloud%20Architecture&descSize=16&descAlignY=58&descColor=E6F4FF" width="100%" alt="Neeraj Kumar Azure Cloud Profile Header"/>
 
 # Senior DevSecOps Architect & Azure Cloud Consultant
 
