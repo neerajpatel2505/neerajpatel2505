@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=00CFFF&background=020617&center=true&vCenter=true&width=900&lines=Neeraj+Kumar;Senior+DevSecOps+Architect;Azure+Cloud+Consultant" alt="Typing SVG" />
+<div align="center">
+
+# Neeraj Kumar
+
+[![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](#)
+[![DevSecOps](https://img.shields.io/badge/DevSecOps-Zero%20Trust-020617?style=for-the-badge&logo=shield&logoColor=00CFFF)](#)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](#)
+
+</div>
 
 # Senior DevSecOps Architect & Azure Cloud Consultant
 
