@@ -3,13 +3,7 @@
 
 
 <div align="center">
-
-
-
-# Neeraj Kumar
-
-**Senior DevSecOps Architect** · **Azure Cloud Consultant**
-
+  
 # Neeraj Kumar
 **Senior DevSecOps Architect** · **Azure Cloud Consultant**
 
